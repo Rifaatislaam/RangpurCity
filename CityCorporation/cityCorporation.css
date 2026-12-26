@@ -603,3 +603,64 @@ Gallery section is here
 .RangpurCityLogo:hover {
   transform: scale(1.3);
 }
+
+
+/* ========== RESPONSIVE + FIX ========== */
+img, iframe { max-width: 100%; }
+section { min-height: auto; }
+.header::after { pointer-events: none; }
+#icon-menu { background: transparent; }
+
+.header-line { margin: 0 0 20px; text-align: center; }
+.second-section > .people > .social-link { width: 100%; }
+
+.container { height: auto; overflow: visible; align-items: center; }
+.frame { width: 100%; max-width: 800px; height: auto; aspect-ratio: 16 / 10; }
+.slider { height: 100%; transition: transform 0.6s ease; }
+.image { flex: 0 0 100%; width: 100%; height: 100%; min-width: 0; object-fit: cover; }
+.tag { position: static; rotate: none; gap: 40px; }
+.RangpurCityLogo { position: static; rotate: none; height: 70px; }
+
+.footer { position: relative; }
+.social-links { position: static; margin: 0; }
+.btn-box-footer { margin: 2rem 0 0; }
+
+@media (max-width: 1200px) {
+  .header, section { padding-inline: 4%; }
+}
+
+@media (max-width: 992px) {
+  .city-corporation { flex-direction: column; }
+  .first-section, .second-section { width: 100%; }
+  .second-section { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+  .second-section > .people { margin-bottom: 0; }
+}
+
+@media (max-width: 900px) {
+  #icon-menu { display: block; }
+  .navigation {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    padding: 1rem 4% 2rem;
+    background: var(--secund-bg-color);
+    border-bottom: 2px solid var(--main-color);
+  }
+  .navigation.open { display: block; }
+  .navigation a { display: block; margin: 0; padding: 1.2rem 0; font-size: 1.8rem; }
+  .row > .col { flex-basis: 50%; }
+  .footer { border-top-left-radius: 70px; }
+  .footer .row { padding-top: 2rem; }
+}
+
+@media (max-width: 600px) {
+  .first-section, .second-section { grid-template-columns: minmax(0, 1fr); }
+  .second-section > .people > .people-img > img { width: 90%; height: auto; aspect-ratio: 1; }
+  .header-line h3 { font-size: 20px; }
+  .tag { gap: 25px; }
+  .row > .col { flex-basis: 100%; text-align: center; }
+  .col h3, .social-links { margin-inline: auto; }
+  .btn-box-footer { margin: 2rem auto 0; justify-content: center; }
+}
