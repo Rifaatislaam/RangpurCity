@@ -293,3 +293,71 @@ form input {
 .btn-box-footer .btn:hover {
   color: var(--main-color);
 }
+
+/* ========== RESPONSIVE ========== */
+img { max-width: 100%; }
+section { min-height: auto; padding-bottom: 4rem; overflow-wrap: break-word; }
+section:first-of-type { padding-top: 10rem; }
+section + section:not(.footer) { padding-top: 2rem; }
+
+.context1 { gap: 3rem; align-items: flex-start; }
+.context1 > .text-section { flex: 1; min-width: 0; }
+.context1 > .image-section { flex: 0 0 300px; width: auto; height: auto; margin: 6rem 0 0; text-align: center; }
+.context1 > .image-section > img { display: block; width: 100%; max-width: 260px; height: auto; max-height: 320px; object-fit: contain; margin: 3rem auto 8px !important; }
+.context1 > .image-section > p { font-size: 1.3rem; }
+.context1 > .image-section > a { justify-content: center; font-size: 1.3rem; }
+
+.highlight-withIcon { display: inline-block; margin: 0; font-size: 1.6rem; text-align: left; }
+
+.footer { position: relative; }
+.social-links { position: static; margin: 0; }
+.btn-box-footer { margin: 2rem 0 0; }
+
+@media (max-width: 900px) {
+  section { padding-inline: 5%; }
+  .context1 { flex-direction: column; align-items: stretch; gap: 1rem; }
+  .context1 > .image-section { flex: none; width: 100%; margin: 0; }
+  .pera { text-align: left; }
+  .row > .col { flex-basis: 50%; }
+  .footer { border-top-left-radius: 60px; }
+}
+@media (max-width: 600px) {
+  .text-animate { font-size: 2.6rem; }
+  .HeadContext { font-size: 2.3rem; }
+  .row > .col { flex-basis: 100%; text-align: center; }
+  .col h3, .social-links { margin-inline: auto; }
+  .btn-box-footer { margin: 2rem auto 0; }
+}
+
+/* ========== ছোট ছবি: লেখা ছবির চারপাশে থাকবে ========== */
+.context1 { display: flow-root; }
+.context1 > .image-section { float: right; width: 220px; margin: 2rem 0 1rem 2.5rem; text-align: center; }
+.image-section figure { margin: 0 0 2rem; }
+.image-section figure img { display: block; width: auto; max-width: 100%; max-height: 170px; margin: 0 auto 6px; border: 1px solid var(--main-color); border-radius: 8px; transition: transform .3s; }
+.image-section figure img:hover { transform: scale(1.06); }
+.image-section figure p { font-size: 1.2rem; line-height: 1.4; }
+.image-section figure a { color: var(--main-color); font-size: 1.2rem; }
+
+/* ========== ভিডিও অংশ ========== */
+.video-box { max-width: 720px; margin: 2rem auto; padding: 16px; background: var(--secund-bg-color); border-radius: 16px; }
+#player { aspect-ratio: 16 / 9; display: grid; place-items: center; text-align: center; font-size: 1.6rem; background: #000; border-radius: 10px; overflow: hidden; }
+#player > * { animation: fade .5s both; }
+#player iframe { width: 100%; height: 100%; border: 0; }
+#player a { color: var(--main-color); }
+#songs { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); gap: 8px; margin-top: 12px; }
+#songs button { padding: 10px; text-align: left; font-size: 1.5rem; color: var(--text-color); background: var(--bg-color); border: 1px solid transparent; border-radius: 10px; cursor: pointer; transition: transform .3s, border-color .3s; }
+#songs button i { color: var(--main-color); margin-right: 6px; }
+#songs button:hover, #songs button.playing { border-color: var(--main-color); transform: translateY(-2px); }
+
+/* ========== Animation ========== */
+.reveal { opacity: 0; transform: translateY(30px); transition: opacity .7s, transform .7s; }
+.reveal.show { opacity: 1; transform: none; }
+@keyframes fade { from { opacity: 0; transform: scale(.96); } }
+@media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } #player > * { animation: none; } }
+
+@media (max-width: 700px) {
+  .context1 > .image-section { float: none; width: 100%; margin: 1rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 12px; }
+  .image-section figure { margin: 0; }
+  .image-section figure img { max-height: 130px; }
+}
+#player video { width: 100%; height: 100%; }
