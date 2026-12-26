@@ -25,117 +25,60 @@
   <link rel="icon" type="image/png" href="../Photo/RangpurCity-logo.png">
 
   <!-- HERE IS THE CUSTOM css LINK -->
-  <link rel="stylesheet" href="../ContactUs/contact.css">
+  <link rel="stylesheet" href="contact.css">
 </head>
 
 <body>
-  <!-- -------------------------------------
-       NAVIGATION SECTION DESIGN
- ------------------------------------- -->
-  <div class="header">
-    <a href="../index1.html">
-      <div class="logo">
-        <div class="logo-name">রংপুর সিটি</div>
-      </div>
-    </a>
-
-    <div class="bx bx-menu" id="icon-menu"></div>
-
+  <header class="header">
+    <a class="brand" href="../index.html">রংপুর সিটি</a>
+    <button type="button" class="bx bx-menu" id="icon-menu" aria-label="মেনু" aria-expanded="false"></button>
     <nav class="navigation">
       <a href="../index.html">হোম</a>
       <a href="../CityCorporation/cityCorporation.html">সিটি কর্পোরেশন</a>
       <a href="../Emergency Service/emergency.html">জরুরি সেবা</a>
       <a href="../History/History.html">ইতিহাস</a>
-      <a href="../ContactUs/contact.html" class="active">যোগাযোগ</a>
-
-      <span class="active-nav"></span>
-
+      <a href="contact.html" class="active">যোগাযোগ</a>
     </nav>
-  </div>
+  </header>
 
-  <section class="contariner">
-    <img src="./Background1.svg" alt="" class="Background1">
-    <img src="./Background2.svg" alt="" class="Background2">
+  <main>
+    <img src="Background1.svg" alt="" class="deco one">
+    <img src="Background2.svg" alt="" class="deco two">
 
-    <div class="content">
-      <!-- ----------------------
-         {LEFT SIDE SECTION} 
-      --------------------------->
-      <div class="left-side">
+    <section class="intro">
+      <h1>যোগাযোগ <span>করুন</span></h1>
+      <p>আপনার মতামত, পরামর্শ বা অভিযোগ আমাদের সেবা আরও উন্নত করতে সাহায্য করে।</p>
+    </section>
 
-        <div class="developerImage details">
-
-          <img src="../Photo/Developer.png" alt="DeveloperImage" class="developer">
-          <div class="github">
-            <a href=""><img src="../Photo/github.svg" alt=""></a>
-          </div>
-          <div class="text-one">রিফাত ইসলাম</div>
-          <div class="text-two">ফ্রন্ট-এন্ড ডেভেলপার </div>
-
+    <div class="wrap">
+      <aside class="panel">
+        <div class="avatar"><img src="../Photo/Developer.png" alt="রিফাত ইসলাম"></div>
+        <h2>রিফাত ইসলাম</h2>
+        <p>ফ্রন্ট-এন্ড ডেভেলপার</p>
+        <p class="about">আপনার রংপুর শহরকে আরও কাছ থেকে জানার সহজ পথ। সেবা, স্থান ও প্রয়োজনীয় সব তথ্য এখানে একসাথে।
+        </p>
+        <div class="links">
+          <a data-link="github" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a data-link="email" aria-label="ইমেইল"><i class="fa-solid fa-envelope"></i></a>
+          <a data-link="whatsapp" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          <a data-link="messenger" aria-label="Messenger"><i class="fa-brands fa-facebook-messenger"></i></a>
         </div>
+      </aside>
 
-        <div class="rangpurLogo details">
-
-          <div class="RangpurCityLogo"> <a href="../index.html">রংপুর সিটি</a></div>
-          <div class="text-two">আপনার রংপুর শহরকে আরও কাছ থেকে জানার সহজ পথ । সেবা, স্থান ও প্রয়োজনীয় সব তথ্য এখানে
-            একসাথে ।
-          </div>
-
-        </div>
-
-        <div class="contactUsIcon details">
-
-          <a href="#" class="btn"><i class="fa-solid fa-envelope"></i></a>
-          <a href="#" class="btn"><i class="fa-brands fa-whatsapp"></i></a>
-          <a href="#" class="btn"><i class="fa-brands fa-facebook-messenger"></i></a>
-
-        </div>
-
-      </div>
-      <!-- ----------------------
-           {RIGHT SIDE SECTION} 
-       --------------------------->
-
-      <div class="right-side">
-        <div class="topic-text">আমাদের কাছে বার্তা পাঠান <i class="fa-regular fa-face-smile"></i></div>
-        <p>" আপনার যেকোনো মতামত, পরামর্শ বা অভিযোগ আমাদের কাছে পাঠাতে পারেন। আপনার মূল্যবান মতামত আমাদের সেবা আরও উন্নত
-          করতে সহায়তা
-          করে। প্রয়োজন হলে আমরা দ্রুত আপনার সাথে যোগাযোগ করার চেষ্টা করবো "</p>
-
-        <!-- ----------------------
-        {FORM SECTION} 
-        --------------------------->
-
-        <form action="#">
-
-          <div class="input-box">
-            <input type="text" placeholder="আপনার নাম লিখুন..">
-          </div>
-
-          <div class="input-box">
-            <input type="mail" placeholder="আপনার ইমেইল ঠিকানা লিখুন..">
-          </div>
-
-          <div class="input-box">
-            <textarea placeholder="আপনার মন্তব্য লিখুন"></textarea>
-          </div>
-
-          <div class="btn">
-            <button>বার্তা পাঠান <i class="fa-solid fa-paper-plane"></i></button>
-          </div>
-
-
-        </form>
-
-      </div>
-
+      <form class="panel" id="contact-form">
+        <h2>আমাদের বার্তা পাঠান</h2>
+        <label>আপনার নাম<input name="name" required maxlength="80" autocomplete="name"></label>
+        <label>ইমেইল<input name="email" type="email" required autocomplete="email"></label>
+        <label>মন্তব্য<textarea name="message" required minlength="10" maxlength="1000" rows="5"></textarea></label>
+        <input type="checkbox" name="botcheck" class="trap" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button type="submit" class="send">বার্তা পাঠান <i class="fa-solid fa-paper-plane"></i></button>
+        <p id="status" role="status"></p>
+      </form>
     </div>
+  </main>
 
-  </section>
-
-
-
-
+  <footer>কপিরাইট ©2026 রংপুর সিটি। ডিজাইন ও ডেভেলপ: <a href="https://github.com/Rifaatislaam">রিফাত ইসলাম</a></footer>
+  <script src="contact.js"></script>
 </body>
 
 </html>
